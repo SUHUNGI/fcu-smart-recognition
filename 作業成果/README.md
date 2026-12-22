@@ -62,7 +62,11 @@ https://drive.google.com/file/d/11OZ4V5udubmEAW_cwB1DUhlmsNDKMUCW/view
 
 ## 8. Matlab onramp證書
 
-待補上證書 PDF。
+[查看證書 PDF](https://drive.google.com/file/d/1rT5_0xbcT3KA4Dsx_S4vZPz0gYRxxipj/view)
+
+```text
+https://drive.google.com/file/d/1rT5_0xbcT3KA4Dsx_S4vZPz0gYRxxipj/view
+```
 
 ## 原始課程資料
 
